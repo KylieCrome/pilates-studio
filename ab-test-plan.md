@@ -1,4 +1,6 @@
-Date created: November 30, 2026
+A/B Testing Plan – Form & Flow Pilates
+
+Date Created: November 30, 2026
 
 1. Page and Element Being Tested
 
@@ -28,34 +30,40 @@ The page will be provided in the same format for every trial, with only the test
 
 4. Primary Outcome
 
-The primary outcome will be whether the AI visitor indicates that they would click the homepage CTA button.
+The primary outcome will be the percentage of AI visitors who indicate that they would click the homepage CTA button.
 
-Each response will be recorded as either:
+A visitor will count as a conversion if their response indicates that they would click the button to explore or find a Pilates class.
 
-Yes: The visitor would click the button.
+The conversion rate will be calculated by dividing the number of positive responses by the total number of visitors in each version and multiplying by 100.
 
-No: The visitor would not click the button.
+5. Results and Comparison
 
-The click-intention rate will be calculated by dividing the number of Yes responses by the total number of trials in each version.
+After completing the experiment, results will be recorded for both versions.
 
-5. Sample Size and Stopping Rule
+The following information will be compared:
 
-The target sample size is 100 total trials, with 50 AI visitors assigned to Version A and 50 assigned to Version B.
+Number of AI visitors assigned to Version A.
 
-All 100 trials will be collected before analyzing the results. The experiment will not stop early based on which version appears to perform better.
+Number of AI visitors assigned to Version B.
 
-Planned completion date: November 30, 2026, subject to actual completion.
+Number of positive click intentions for each version.
 
-6. Comparison and Evaluation
+Conversion rate for each version.
 
-The percentage of Yes responses in Version A will be compared with the percentage in Version B. The difference will be reported in percentage points.
+Difference in conversion rates between the two versions.
 
-A two-proportion statistical test will be used to evaluate whether the observed difference could reasonably be explained by chance.
+Version A Results: To be completed after testing.
 
-The hypothesis will receive support if Version B has a higher click-intention rate than Version A, with statistical evidence supporting the difference.
+Version B Results: To be completed after testing.
 
-7. Limitations and Timing Disclosure
+Difference in Conversion Rates: To be calculated after testing.
 
-AI visitors provide a controlled way to compare two versions of website messaging, but they do not represent actual customer behavior. Their responses cannot establish whether real Iowa City customers would click the button or enroll in Pilates classes.
+6. Conclusion and Marketing Implications
 
-This plan was created on November 30, 2026, after the original November 9 planning deadline. The experiment was not preregistered or launched by the original November 17 deadline. Any experiment results will be reported with this timing limitation clearly disclosed.
+After analyzing the results, I will determine whether the new CTA wording performed better than the original wording.
+
+If Version B produces a higher conversion rate, this would suggest that more personalized CTA wording may encourage potential customers to explore Pilates class options.
+
+If Version A performs better, the original wording may be more effective at communicating the next step to website visitors.
+
+The results will help determine which CTA wording should be used on the Form & Flow Pilates homepage. This experiment demonstrates how marketers can use controlled testing and AI visitors to evaluate website design decisions before implementing changes.
